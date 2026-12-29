@@ -9,9 +9,13 @@ Technicienne en formation en infrastructure digitale (2025–2027), à la recher
 - SQL et analyse de logs
 
 ## Projets
-- Réseau sous Packet Tracer
+- Conception d’un réseau sous Packet Tracer (équipe de quatre, VLSM)
+- Test d’intrusion en laboratoire virtuel (Kali Linux, Metasploit)
+- Sécurité web avec DVWA
 - Serveur Windows DHCP et DNS
-- Scripting et bases de données
+- Configuration IP sous Windows
+
+Portfolio : https://souidy.github.io/lamyaa-souidy/
 
 ## Contact
 lamyaasouidy22@gmail.com
